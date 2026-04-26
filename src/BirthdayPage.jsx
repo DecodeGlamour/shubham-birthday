@@ -1,3 +1,5 @@
+import birthdayGif from "./images/g1.gif";
+
 function BirthdayPage({ onNext, onBack }) {
   return (
     <>
@@ -132,7 +134,7 @@ function BirthdayPage({ onNext, onBack }) {
         <div className="bday-content">
 
           <div className="gif-wrap">
-            <img className="bday-gif" src="/src/images/g2.gif" alt="birthday" />
+            <img src={birthdayGif} alt="birthday" />
           </div>
 
           <h1 className="bday-title">Happy Birthday,<br />Shubham! 🎂</h1>
